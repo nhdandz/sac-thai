@@ -1,0 +1,27 @@
+# Môi trường ảo cục bộ — gắn đường dẫn tuyệt đối của máy host, KHÔNG đem vào image
+.venv/
+
+# Dữ liệu & artefact huấn luyện không cần lúc chạy API
+data/
+doc/
+output/
+baseline_models/
+visobert_finetuned/checkpoint-*/
+pretrained/
+Vietnamese-Sentiment-visobert/
+*.ipynb
+
+# Script huấn luyện / thử nghiệm
+1_prepare_data.py
+2_train_model.py
+3_evaluate_model.py
+train_test.py
+test_download.py
+model_load.py
+
+# Rác hệ thống / cache
+.DS_Store
+__pycache__/
+*.pyc
+.git/
+.claude/

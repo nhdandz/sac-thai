@@ -1,0 +1,27 @@
+# === Môi trường ảo (gắn path tuyệt đối máy host, tạo lại được) ===
+.venv/
+venv/
+__pycache__/
+*.pyc
+.python-version
+
+# === Trọng số mô hình (file lớn 372MB, vượt giới hạn 100MB của GitHub) ===
+# Model được đóng gói qua Docker image, không commit vào git.
+visobert_finetuned/
+pretrained/
+Vietnamese-Sentiment-visobert/
+baseline_models/
+*.safetensors
+*.bin
+*.pt
+*.pth
+
+# === Dữ liệu & kết quả huấn luyện ===
+data/
+output/
+doc/
+
+# === Rác hệ thống / IDE ===
+.DS_Store
+.idea/
+.vscode/
